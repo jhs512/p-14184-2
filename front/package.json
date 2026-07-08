@@ -1,0 +1,39 @@
+{
+  "name": "p-14183-2",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "format": "prettier --write .",
+    "tsc": "tsc6 --noEmit",
+    "check": "pnpm format && pnpm tsc && pnpm lint",
+    "typecheck": "tsc6 --noEmit"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "openapi-fetch": "^0.17.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@trivago/prettier-plugin-sort-imports": "^6.0.2",
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.0",
+    "prettier": "^3.8.4",
+    "tailwindcss": "4.3.5",
+    "typescript": "npm:@typescript/typescript6@6.0.2"
+  },
+  "packageManager": "pnpm@12.21.0",
+  "engines": {
+    "node": ">=26.13.1 <27",
+    "pnpm": "12.21.0"
+  }
+}
